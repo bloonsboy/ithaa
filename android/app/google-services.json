@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "764015400766",
+    "project_id": "itha-app",
+    "storage_bucket": "itha-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:764015400766:android:83318b93ccd9f17a3a7e6f",
+        "android_client_info": {
+          "package_name": "com.example.itha"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "764015400766-33cb7all4rg4ukr3rj7jr2fvotau4h5s.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCjQEhCkLoPAQRotBj5PRd0mfO0AfCLLH4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "764015400766-33cb7all4rg4ukr3rj7jr2fvotau4h5s.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
